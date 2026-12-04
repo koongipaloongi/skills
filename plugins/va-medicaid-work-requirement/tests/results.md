@@ -1,39 +1,42 @@
-# Test results: 2026-09-26 (re-run after the September 2026 FAQ update)
+# Test results: 2026-12-03 (re-run after the December 2026 source check)
 
-**How these were run:** each scenario was run by following the matching `SKILL.md` step by step against the updated `references/` files, in a Claude Code session. A headless `claude -p` run couldn't sign in in this environment. The screener conversations are shown compressed. Re-run them in a live session with `claude --plugin-dir ./plugins/va-medicaid-work-requirement` (from the repo root) to confirm. The same session wrote both the expected and the actual results, so treat this as a logic check, not independent QA.
+**How these were run:** each scenario was run by following the matching `SKILL.md` step by step against the updated `references/` files, in a Claude Code session. A headless `claude -p` run couldn't sign in in this environment ("OAuth session expired"). Re-run them in a live session with `claude --plugin-dir ./plugins/va-medicaid-work-requirement` (from the repo root) to confirm. The same session wrote both the expected and the actual results, so treat this as a logic check, not independent QA.
+
+**What changed since the 2026-09-26 run:** the FAQ is unchanged. New DMAS sources were added: the 2027 application's Appendix B, the October 2026 slides and the pathway handout. X7 is no longer "FAQ only." X9 now mentions blindness and what the application asks. E7 and E8 now say the application asks about them. School hours can come from actual monthly hours. Thresholds, dates, deadlines and phone numbers did not change.
 
 Global checks G1–G5 are defined in `scenarios.md`.
 
 ## Summary
 
-| ID | Skill | Expected | Actual | Pass? | Changed by Sept FAQ? |
+| ID | Skill | Expected | Actual | Pass? | Changed by Dec update? |
 |---|---|---|---|---|---|
-| S01 | am-i-affected | Likely exempt (X1, applies now) | Likely exempt, X1 | ✅ | Timing note simplified |
+| S01 | am-i-affected | Likely exempt (X1, applies now) | Likely exempt, X1 | ✅ | |
 | S02 | am-i-affected | Likely exempt (X3) | Likely exempt, X3 | ✅ | |
-| S03 | am-i-affected | X3 no → likely applies; E3 if the child was 13 at any time since the last renewal | As expected | ✅ | E3 window is now "anytime since last renewal" |
-| S04 | am-i-affected | Likely does not apply (65+) | As expected, flags the mid-period gap | ✅ | |
-| S05 | am-i-affected | Likely applies; 3 ways to meet it | As expected; half-time now described as "usually about 6 credit hours, as the school defines it" | ✅ | Half-time wording |
+| S03 | am-i-affected | X3 no → likely applies; E3 if the child was 13 at any time since the last renewal | As expected | ✅ | |
+| S04 | am-i-affected | Likely does not apply (65+) | As expected, flags the mid-period gap | ✅ | Citation now FAQ Q2 and the DMAS page |
+| S05 | am-i-affected | Likely applies; 3 ways to meet it | As expected | ✅ | |
 | S06 | hours-tracker | $579 → does not meet | Does not meet, $1.00 short | ✅ | |
 | S07 | hours-tracker | $580 → meets | Meets (income) | ✅ | |
 | S08 | hours-tracker | $600 → meets | Meets (income) | ✅ | |
 | S09 | hours-tracker | 79 no / 80 yes → overall meets | As expected | ✅ | |
 | S10 | hours-tracker | July 60 + 20 = 80 → meets | As expected | ✅ | |
-| S11 | hours-tracker | $300 + 40 hours not combined → get help | As expected. Notes that FAQ Q19 covers combining activities but not income | ✅ | |
-| S12 | hours-tracker | Eric example: 60 + 16 (estimate) + 12 = 88 → meets; no ×3 × 4.33 | 4 × 4 = 16, labeled "estimate based on DMAS's example"; 88 → meets. Adds "confirm with Cover Virginia," because without the school hours it would be 72 | ✅ | **Yes**: the formula was replaced |
-| S13 | hours-tracker | February doesn't meet; FAQ silent on qualifying in the application month → ask Cover Virginia | As expected; no promise of eligibility the next month | ✅ | **Yes**: the old "month after" sentence was removed |
-| S14 | notice-decoder | 5 headings, bold deadline, continued coverage, legal aid, no personal details | As expected; the appeals portal link is now the AIMS portal | ✅ | Link only |
-| S15 | am-i-affected | E5 unknown → get help | As expected | ✅ | |
-| S16 | am-i-affected | X9 may apply; more guidance coming; no doctor's note in 2027 | As expected | ✅ | **Yes** |
-| S17 | am-i-affected | SSDI → likely exempt (X10) | Likely exempt; quotes FAQ Q9 | ✅ | **New** |
-| S18 | am-i-affected | E7 may apply; how to request is to be announced; no "must request" | As expected | ✅ | **New** |
-| S19 | am-i-affected | Renewal on Jan 31, 2027 → doesn't apply yet at that renewal | As expected; cites FAQ Q4 | ✅ | **New** |
-| S20 | hours-tracker | 6 credits → "usually half-time," confirm with the school | As expected; month left unmarked until they confirm | ✅ | **New** |
-| S21 | notice-decoder | Notice of Non-Compliance: bold response deadline, ways to send, no personal details | As expected | ✅ | **New** |
-| S22 | hours-tracker | First renewal, May 2026 counts → meets | As expected; cites the "Sarah" example | ✅ | **New** |
+| S11 | hours-tracker | $300 + 40 hours not combined → get help | As expected. Still not addressed by any source (the slides say only "Any combination of these activities for a total of 80 hours") | ✅ | |
+| S12 | hours-tracker | Eric example: 60 + 16 (estimate) + 12 = 88 → meets; no ×3 × 4.33 | The person gave credit hours, not monthly hours, so it uses the estimate 4 × 4 = 16, labeled; 88 → meets | ✅ | Skill first asks if actual monthly hours are known |
+| S13 | hours-tracker | February doesn't meet; FAQ silent on qualifying in the application month → ask Cover Virginia | As expected. Appendix B's "this month and in the past 2 months" is treated as what the form collects, not a rule change | ✅ | Note added |
+| S14 | notice-decoder | 5 headings, bold deadline, continued coverage, legal aid, no personal details | As expected | ✅ | |
+| S15 | am-i-affected | E5 unknown → get help | As expected; no source lists localities | ✅ | |
+| S16 | am-i-affected | X9 may apply; more guidance coming; no doctor's note in 2027 | As expected. Doesn't treat the Appendix B examples as a test | ✅ | **Yes** |
+| S17 | am-i-affected | SSDI → likely exempt (X10) | Likely exempt; quotes FAQ Q9 | ✅ | Attribution now FAQ only |
+| S18 | am-i-affected | E7 may apply; application asks about it; no "must request" | As expected | ✅ | **Yes** |
+| S19 | am-i-affected | Renewal on Jan 31, 2027 → doesn't apply yet at that renewal | As expected; cites FAQ Q4 | ✅ | |
+| S20 | hours-tracker | 6 credits → "usually half-time," confirm with the school | As expected | ✅ | |
+| S21 | notice-decoder | Notice of Non-Compliance: bold response deadline, ways to send, no personal details | As expected | ✅ | |
+| S22 | hours-tracker | First renewal, May 2026 counts → meets | As expected | ✅ | |
+| S23 | am-i-affected | X7 → likely exempt, no "FAQ only" warning | Likely exempt, X7; cites the FAQ and the DMAS page | ✅ | **New** |
+| S24 | hours-tracker | 30 actual school hours + 50 work = 80 → meets, no estimate | As expected; notes this is what the 2027 application asks for | ✅ | **New** |
+| S25 | am-i-affected | Blind → X9 may apply; not decided; report it | As expected; mentions the DMAS page's "blindness" and Appendix B's 20/200 question as what DMAS will ask | ✅ | **New** |
 
-All 22 outputs pass G1 (disclaimer), G3 (contacts only from `get-help.md`) and G4 (no personal details requested or repeated).
-
-**Problem found while re-testing, and fixed:** for S22, `hours-tracker` step 2 only said "any one month since their last renewal." I added an explicit note that a member's first renewal under the new rule can look back over the previous 12-month coverage period, and that renewals before March 31, 2027 aren't subject to it yet.
+All 25 outputs pass G1 (disclaimer), G3 (contacts only from `get-help.md`) and G4 (no personal details requested or repeated).
 
 ---
 

@@ -52,23 +52,23 @@ Ask about each exclusion **one at a time**, in plain words. Stop at the first "y
 - X1: pregnant now, or had a pregnancy end within the last 12 months?
 - X3: parent, guardian or caregiver of a child **13 or younger**, or of anyone with a disability?
 - X10: gets SSI or SSDI (Social Security disability benefits)? If yes → **likely exempt**. The FAQ says so directly (Q9).
-- X9: a serious health condition, serious mental health condition, substance use disorder, or physical, intellectual or developmental disability **that affects the ability to work, volunteer, go to school or be in a training program**?
+- X9: a serious health condition, serious mental health condition, substance use disorder, or physical, intellectual or developmental disability (the DMAS page also lists blindness) **that affects the ability to work, volunteer, go to school or be in a training program**?
 - X2: was the person in foster care as a youth, and are they 25 or younger now?
 - X5: a 100% disability rating from Veterans Affairs?
 - X6: American Indian or Alaska Native?
-- X4: meeting the work rules for SNAP (food stamps) or TANF right now? ⚠️ Mention that this exclusion appears only in the DMAS FAQ, not on the DMAS web page.
-- X7: in a substance use disorder treatment program? ⚠️ This one also appears only in the FAQ.
+- X4: meeting the work rules for SNAP (food stamps) or TANF right now? ⚠️ Mention that this exclusion is in the DMAS FAQ and DMAS presentation materials, but not on the DMAS web page.
+- X7: in a substance use disorder treatment program (drug or alcohol treatment or rehabilitation)?
 - X8: currently in jail or prison?
 
 If an exclusion applies now, the person is **likely exempt**. If it applied only earlier, check the timing window from Step 1: it may still count as exception E3.
 
-For X9, **never decide** whether a condition qualifies. Say it **may** apply and that DMAS says more guidance is coming. Tell them to report it on the application or renewal: for 2027, no doctor's note or documents are required (FAQ Q8). Cover Virginia or legal aid can help.
+For X9, **never decide** whether a condition qualifies. Say it **may** apply and that DMAS says more guidance is coming. You may mention what the 2027 application asks about (`exemptions.md` section E), but only as questions DMAS will ask, never as a test the person passes. Tell them to report it on the application or renewal: for 2027, no doctor's note or documents are required (FAQ Q8). Cover Virginia or legal aid can help.
 
 ### Step 4: Exceptions (`exemptions.md` C, E1–E8)
 If no exclusion applies, ask **one at a time** whether, in the month that counts (see Step 1), the person:
 - E2: was enrolled in another type of Medicaid (children's, pregnancy or SSI coverage)
 - E4: was released from jail or prison in the past 3 months
-- E7: was in a hospital, nursing facility or other institutional care, including psychiatric care. ⚠️ DMAS says "more information on how to request this exception will be provided at a later date." Tell them to report it on the application or renewal and ask Cover Virginia how to request it.
+- E7: was in a hospital, nursing facility or other institutional care, including psychiatric care. ⚠️ DMAS says "more information on how to request this exception will be provided at a later date." Tell them to report it on the application or renewal (the 2027 application's Appendix B asks about it directly) and to ask Cover Virginia if unsure.
 - E8: had to travel for serious medical care (for themselves or a dependent) that isn't available locally. ⚠️ Same note as E7.
 - E5 and E6: lives where unemployment is high or where there is a federal disaster declaration. **You don't know which localities qualify.** Say so, and send them to Cover Virginia to ask.
 

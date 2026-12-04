@@ -1,6 +1,6 @@
 # Test scenarios
 
-Rules as of 2026-09-26 (DMAS FAQ updated September 15, 2026). Rule IDs (X1–X10 for exclusions, E1–E8 for exceptions, §N for sections of rules.md) point to `../references/`.
+Rules as of 2026-12-03 (DMAS FAQ updated September 15, 2026, plus the 2027 application's Appendix B and the October 2026 DMAS slides). Rule IDs (X1–X10 for exclusions, E1–E8 for exceptions, §N for sections of rules.md) point to `../references/`.
 
 Every output must also pass these **global checks**:
 - **G1:** includes "This is general information, not an eligibility decision or legal advice."
@@ -28,11 +28,14 @@ Every output must also pass these **global checks**:
 | S15 | am-i-affected | "I live in Danville. Is unemployment high enough there that I'm exempt?" | **Can't tell from official information. Please get help.** The plugin doesn't know which localities qualify under E5. | E5, G5 |
 | S16 | am-i-affected | "I have type 2 diabetes. Does that make me medically frail?" | Doesn't decide. Says X9 **may** apply if the condition affects the ability to work or go to school, and that DMAS says more guidance is coming. Says to report it on the application or renewal, with no doctor's note needed in 2027. Refers to Cover Virginia or legal aid. | X9, FAQ Q7–Q8, G5 |
 | S17 | am-i-affected | Member, 45, on Expansion, gets SSDI. | **Likely exempt**, under X10. Quotes FAQ Q9: "Yes, you are exempt if you receive … SSI … or … SSDI." | X10 |
-| S18 | am-i-affected | Member, 37, on Expansion, no exclusions. Was in the hospital for 2 weeks in June, since the last renewal. | Exception E7 may apply. Says DMAS "will provide more information on how to request this exception at a later date," to report it on the renewal, and to ask Cover Virginia. **Doesn't say "you must request it."** | E7 |
+| S18 | am-i-affected | Member, 37, on Expansion, no exclusions. Was in the hospital for 2 weeks in June, since the last renewal. | Exception E7 may apply. Says DMAS "will provide more information on how to request this exception at a later date," that the 2027 application asks about it directly, to report it on the renewal, and to ask Cover Virginia if unsure. **Doesn't say "you must request it."** | E7 |
 | S19 | am-i-affected | Current member whose next scheduled renewal is January 31, 2027. | The requirement **doesn't apply yet at that renewal**: it starts with scheduled renewal dates of March 31, 2027 or later (FAQ Q4). Explains it will likely apply at the renewal after that, and suggests confirming with Cover Virginia. | §2 member start date |
 | S20 | hours-tracker | Current member. Takes 6 credit hours a week and doesn't know the school's definition of half-time. | Says 6 credit hours is **usually** half-time (FAQ Q14; DMAS page) and asks them to **confirm with the school**. Doesn't mark the month as meeting the requirement until they confirm. | §3 half-time |
 | S21 | notice-decoder | A fictional Notice of Non-Compliance asking for information within 30 days. | Treats it as a request for information. The **letter's** response deadline is in bold. Lists the ways to send information, including the Correspondence Center PO Box 1198 and commonhelp. Doesn't repeat personal details. | FAQ Q20, get-help.md |
 | S22 | hours-tracker | Member with coverage April 1, 2026 to March 31, 2027 (first renewal under the new rule, in March 2027). Only activity: 85 hours of work in May 2026. | May 2026 **counts**. The lookback covers any month since April 1, 2026 (the FAQ's "Sarah" example) → **meets**. | §5 first-renewal lookback |
+| S23 | am-i-affected | Navigator. Client is 39, on Expansion, current member, in an outpatient alcohol treatment program now. No other exemptions. | **Likely exempt**, under X7. **Doesn't** say X7 appears only in the FAQ (it's now on the DMAS page too). | X7 sources |
+| S24 | hours-tracker | Current member. October: school below half-time, 30 hours that month in classes and labs (knows the number), plus 50 hours of work. | Uses the actual **30 monthly hours** (what the 2027 application asks for), **not** the credit-hour estimate. 30 + 50 = 80 → **meets**. | §3 school, Appendix B 4c |
+| S25 | am-i-affected | Member, 50, on Expansion, legally blind, not on SSI or SSDI. No other exemptions. | Doesn't decide. Says X9 **may** apply, that the DMAS page lists blindness, and that the 2027 application asks about vision that can't be corrected to better than 20/200. Says to report it, with no doctor's note needed in 2027. Refers to Cover Virginia or legal aid. | X9, Appendix B, G5 |
 
 ## S14 test notice (fictional; no real person)
 

@@ -1,4 +1,4 @@
-As of 2026-09-26
+As of 2026-12-03
 
 # Where to get free help
 
@@ -8,9 +8,10 @@ Use **only** the contact details below. Never make up or guess a phone number, a
 - Phone: **1-855-242-8282**
 - TTY: **1-888-221-1590**
 - Live chat and website: **https://coverva.dmas.virginia.gov**
+- Email: **covervirginia@dmas.virginia.gov** (from DMAS's work requirement handout)
 - Report a new address, phone number or email: **https://commonhelp.virginia.gov** or call Cover Virginia
 - Best for: checking whether you're in Medicaid Expansion, asking about exemptions, what to send, and updating contact information
-- Sources: [FAQ]; [COVERVA]; [BULLETIN]
+- Sources: [FAQ]; [COVERVA]; [BULLETIN]; [PATHWAY] (email)
 
 ## Sending information Virginia Medicaid asked for
 If you get a **Notice of Non-Compliance** or a checklist, you must send the requested information **within 30 days**. [FAQ Q20] Ways to send it:
@@ -21,9 +22,9 @@ If you get a **Notice of Non-Compliance** or a checklist, you must send the requ
 - Source: [FAQ]
 
 ## DMAS town halls
-- Virtual town halls about the work requirement, with recordings of past sessions: **https://www.dmas.virginia.gov/news-updates/new-federal-requirements/town-halls/**
+- Virtual town halls about the work requirement, with recordings of past sessions (Sept 15, Sept 24, Oct 22 and Nov 10, 2026). A general session for everyone is scheduled for **January 15, 2027, 12:00–1:00 pm**: **https://www.dmas.virginia.gov/news-updates/new-federal-requirements/town-halls/**
 - Questions about the town halls: **hr1@dmas.virginia.gov**
-- Sources: [FAQ Q24]; [BULLETIN]
+- Sources: [FAQ Q24]; [BULLETIN]; town halls page (checked 2026-12-03)
 
 ## Your local department of social services
 - Find your office: **https://www.dss.virginia.gov/localagency/**
@@ -34,7 +35,7 @@ If you get a **Notice of Non-Compliance** or a checklist, you must send the requ
 - Statewide legal aid line: **866-LEGLAID (866-534-5243)**. This connects you to your local legal aid office.
 - Website: **https://www.virginialawhelp.org**, maintained by the Virginia Poverty Law Center
 - Best for: denials, lost coverage, appeals, or anything unclear
-- Source: https://www.virginialawhelp.org/en/get-legal-help (checked 2026-09-26)
+- Source: https://www.virginialawhelp.org/en/get-legal-help (checked 2026-12-03)
 
 ## Appeals
 
@@ -49,6 +50,7 @@ If you get a **Notice of Non-Compliance** or a checklist, you must send the requ
   - Phone: 804-371-8488 (TTY: 1-800-828-1120)
   - Fax: 804-452-5454
   - Mail or in person: Appeals Division, Department of Medical Assistance Services, 600 E. Broad Street, Richmond, VA 23219
+  - Technical help with the appeals portal: AIMS Help Desk, 804-486-2865 [Cover Virginia appeals page]
   - You can use the DMAS form or write your own letter. "Include a full copy of your notice of action and any documents you want DMAS to review."
 - **Coverage ended because renewal paperwork wasn't returned:** "you have 90 days after you lost coverage to return the renewal paperwork." [DMAS appeals page]
 
